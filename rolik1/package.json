@@ -1,0 +1,24 @@
+{
+  "name": "rolik1",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Reel out/.raw.mp4 --crf=18 --audio-bitrate=320k --concurrency=4 && ffmpeg -y -v error -i out/.raw.mp4 -c:v copy -af alimiter=limit=0.8:level=0:latency=1 -ar 48000 -c:a aac -b:a 192k -movflags +faststart out/rolik1.mp4 && rm out/.raw.mp4",
+    "lint": "tsc"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.552",
+    "@remotion/cli": "4.0.552",
+    "@remotion/fonts": "4.0.552",
+    "@remotion/media": "4.0.552",
+    "@remotion/renderer": "4.0.552",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.552"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

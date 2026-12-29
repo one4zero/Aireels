@@ -1,0 +1,779 @@
+[
+ {
+  "text": "Эту",
+  "startMs": 0,
+  "endMs": 540,
+  "timestampMs": 270,
+  "confidence": 0.87
+ },
+ {
+  "text": "технологию",
+  "startMs": 540,
+  "endMs": 1320,
+  "timestampMs": 930,
+  "confidence": 0.99
+ },
+ {
+  "text": "отвергло",
+  "startMs": 1320,
+  "endMs": 2080,
+  "timestampMs": 1700,
+  "confidence": 0.9
+ },
+ {
+  "text": "телевидение,",
+  "startMs": 2080,
+  "endMs": 3100,
+  "timestampMs": 2590,
+  "confidence": 0.98
+ },
+ {
+  "text": "а",
+  "startMs": 3260,
+  "endMs": 3420,
+  "timestampMs": 3340,
+  "confidence": 0.95
+ },
+ {
+  "text": "сегодня",
+  "startMs": 3420,
+  "endMs": 3900,
+  "timestampMs": 3660,
+  "confidence": 1.0
+ },
+ {
+  "text": "она,",
+  "startMs": 3900,
+  "endMs": 4300,
+  "timestampMs": 4100,
+  "confidence": 0.98
+ },
+ {
+  "text": "скорее",
+  "startMs": 4300,
+  "endMs": 4700,
+  "timestampMs": 4500,
+  "confidence": 0.99
+ },
+ {
+  "text": "всего,",
+  "startMs": 4700,
+  "endMs": 5020,
+  "timestampMs": 4860,
+  "confidence": 1.0
+ },
+ {
+  "text": "лежит",
+  "startMs": 5080,
+  "endMs": 5340,
+  "timestampMs": 5210,
+  "confidence": 1.0
+ },
+ {
+  "text": "у",
+  "startMs": 5340,
+  "endMs": 5440,
+  "timestampMs": 5390,
+  "confidence": 1.0
+ },
+ {
+  "text": "тебя",
+  "startMs": 5380,
+  "endMs": 5600,
+  "timestampMs": 5490,
+  "confidence": 1.0
+ },
+ {
+  "text": "в",
+  "startMs": 5600,
+  "endMs": 5780,
+  "timestampMs": 5690,
+  "confidence": 1.0
+ },
+ {
+  "text": "кармане.",
+  "startMs": 5780,
+  "endMs": 6360,
+  "timestampMs": 6070,
+  "confidence": 1.0
+ },
+ {
+  "text": "Прямо",
+  "startMs": 6720,
+  "endMs": 6980,
+  "timestampMs": 6850,
+  "confidence": 0.99
+ },
+ {
+  "text": "в",
+  "startMs": 6980,
+  "endMs": 7160,
+  "timestampMs": 7070,
+  "confidence": 0.99
+ },
+ {
+  "text": "симке",
+  "startMs": 7160,
+  "endMs": 7540,
+  "timestampMs": 7350,
+  "confidence": 0.71
+ },
+ {
+  "text": "и",
+  "startMs": 7540,
+  "endMs": 7860,
+  "timestampMs": 7700,
+  "confidence": 0.96
+ },
+ {
+  "text": "в",
+  "startMs": 7860,
+  "endMs": 8080,
+  "timestampMs": 7970,
+  "confidence": 0.93
+ },
+ {
+  "text": "банковской",
+  "startMs": 8080,
+  "endMs": 8460,
+  "timestampMs": 8270,
+  "confidence": 1.0
+ },
+ {
+  "text": "карте.",
+  "startMs": 8460,
+  "endMs": 9100,
+  "timestampMs": 8780,
+  "confidence": 0.99
+ },
+ {
+  "text": "1991",
+  "startMs": 9920,
+  "endMs": 10680,
+  "timestampMs": 10300,
+  "confidence": 0.95
+ },
+ {
+  "text": "год.",
+  "startMs": 10680,
+  "endMs": 11360,
+  "timestampMs": 11020,
+  "confidence": 0.95
+ },
+ {
+  "text": "Инженеры",
+  "startMs": 11740,
+  "endMs": 12120,
+  "timestampMs": 11930,
+  "confidence": 0.96
+ },
+ {
+  "text": "компании",
+  "startMs": 12120,
+  "endMs": 12580,
+  "timestampMs": 12350,
+  "confidence": 0.99
+ },
+ {
+  "text": "Sun",
+  "startMs": 12580,
+  "endMs": 12920,
+  "timestampMs": 12750,
+  "confidence": 0.56
+ },
+ {
+  "text": "придумывают",
+  "startMs": 12920,
+  "endMs": 13620,
+  "timestampMs": 13270,
+  "confidence": 0.99
+ },
+ {
+  "text": "язык",
+  "startMs": 13620,
+  "endMs": 14020,
+  "timestampMs": 13820,
+  "confidence": 1.0
+ },
+ {
+  "text": "для",
+  "startMs": 14020,
+  "endMs": 14200,
+  "timestampMs": 14110,
+  "confidence": 1.0
+ },
+ {
+  "text": "умной",
+  "startMs": 14200,
+  "endMs": 14560,
+  "timestampMs": 14380,
+  "confidence": 0.97
+ },
+ {
+  "text": "техники",
+  "startMs": 14560,
+  "endMs": 15060,
+  "timestampMs": 14810,
+  "confidence": 1.0
+ },
+ {
+  "text": "и",
+  "startMs": 15060,
+  "endMs": 15420,
+  "timestampMs": 15240,
+  "confidence": 0.68
+ },
+ {
+  "text": "называют",
+  "startMs": 15420,
+  "endMs": 15840,
+  "timestampMs": 15630,
+  "confidence": 1.0
+ },
+ {
+  "text": "его",
+  "startMs": 15840,
+  "endMs": 16220,
+  "timestampMs": 16030,
+  "confidence": 1.0
+ },
+ {
+  "text": "Oak,",
+  "startMs": 16220,
+  "endMs": 16660,
+  "timestampMs": 16440,
+  "confidence": 0.36
+ },
+ {
+  "text": "то",
+  "startMs": 16920,
+  "endMs": 17060,
+  "timestampMs": 16990,
+  "confidence": 0.93
+ },
+ {
+  "text": "есть",
+  "startMs": 17060,
+  "endMs": 17400,
+  "timestampMs": 17230,
+  "confidence": 1.0
+ },
+ {
+  "text": "дуб.",
+  "startMs": 17400,
+  "endMs": 17720,
+  "timestampMs": 17560,
+  "confidence": 0.6
+ },
+ {
+  "text": "Они",
+  "startMs": 18120,
+  "endMs": 18340,
+  "timestampMs": 18230,
+  "confidence": 0.99
+ },
+ {
+  "text": "борются",
+  "startMs": 18340,
+  "endMs": 18720,
+  "timestampMs": 18530,
+  "confidence": 1.0
+ },
+ {
+  "text": "за",
+  "startMs": 18720,
+  "endMs": 18920,
+  "timestampMs": 18820,
+  "confidence": 1.0
+ },
+ {
+  "text": "большой",
+  "startMs": 18920,
+  "endMs": 19360,
+  "timestampMs": 19140,
+  "confidence": 0.98
+ },
+ {
+  "text": "контракт",
+  "startMs": 19360,
+  "endMs": 19820,
+  "timestampMs": 19590,
+  "confidence": 0.99
+ },
+ {
+  "text": "на",
+  "startMs": 19820,
+  "endMs": 19940,
+  "timestampMs": 19880,
+  "confidence": 1.0
+ },
+ {
+  "text": "телеприставке",
+  "startMs": 19940,
+  "endMs": 21000,
+  "timestampMs": 20470,
+  "confidence": 0.94
+ },
+ {
+  "text": "и",
+  "startMs": 21264,
+  "endMs": 21440,
+  "timestampMs": 21352,
+  "confidence": 0.55
+ },
+ {
+  "text": "проигрывают.",
+  "startMs": 21440,
+  "endMs": 22300,
+  "timestampMs": 21870,
+  "confidence": 0.99
+ },
+ {
+  "text": "Их",
+  "startMs": 23920,
+  "endMs": 24160,
+  "timestampMs": 24040,
+  "confidence": 0.98
+ },
+ {
+  "text": "фирму",
+  "startMs": 24160,
+  "endMs": 24440,
+  "timestampMs": 24300,
+  "confidence": 0.98
+ },
+ {
+  "text": "возвращают",
+  "startMs": 24440,
+  "endMs": 25060,
+  "timestampMs": 24750,
+  "confidence": 1.0
+ },
+ {
+  "text": "обратно",
+  "startMs": 25060,
+  "endMs": 25420,
+  "timestampMs": 25240,
+  "confidence": 1.0
+ },
+ {
+  "text": "в",
+  "startMs": 25420,
+  "endMs": 25600,
+  "timestampMs": 25510,
+  "confidence": 0.99
+ },
+ {
+  "text": "Sun.",
+  "startMs": 25600,
+  "endMs": 25900,
+  "timestampMs": 25750,
+  "confidence": 0.95
+ },
+ {
+  "text": "Казалось",
+  "startMs": 26260,
+  "endMs": 26680,
+  "timestampMs": 26470,
+  "confidence": 1.0
+ },
+ {
+  "text": "бы,",
+  "startMs": 26680,
+  "endMs": 27120,
+  "timestampMs": 26900,
+  "confidence": 1.0
+ },
+ {
+  "text": "конец.",
+  "startMs": 27280,
+  "endMs": 27880,
+  "timestampMs": 27580,
+  "confidence": 1.0
+ },
+ {
+  "text": "Но",
+  "startMs": 27980,
+  "endMs": 28360,
+  "timestampMs": 28170,
+  "confidence": 0.71
+ },
+ {
+  "text": "команда",
+  "startMs": 28360,
+  "endMs": 28840,
+  "timestampMs": 28600,
+  "confidence": 0.99
+ },
+ {
+  "text": "разворачивается",
+  "startMs": 28840,
+  "endMs": 29500,
+  "timestampMs": 29170,
+  "confidence": 1.0
+ },
+ {
+  "text": "в",
+  "startMs": 29500,
+  "endMs": 29740,
+  "timestampMs": 29620,
+  "confidence": 1.0
+ },
+ {
+  "text": "интернет.",
+  "startMs": 29740,
+  "endMs": 30260,
+  "timestampMs": 30000,
+  "confidence": 0.94
+ },
+ {
+  "text": "Имя",
+  "startMs": 30580,
+  "endMs": 30860,
+  "timestampMs": 30720,
+  "confidence": 0.98
+ },
+ {
+  "text": "Oak",
+  "startMs": 30860,
+  "endMs": 31120,
+  "timestampMs": 30990,
+  "confidence": 0.39
+ },
+ {
+  "text": "уже",
+  "startMs": 31120,
+  "endMs": 31520,
+  "timestampMs": 31320,
+  "confidence": 0.98
+ },
+ {
+  "text": "занято",
+  "startMs": 31520,
+  "endMs": 32040,
+  "timestampMs": 31780,
+  "confidence": 1.0
+ },
+ {
+  "text": "и",
+  "startMs": 32040,
+  "endMs": 32380,
+  "timestampMs": 32210,
+  "confidence": 0.58
+ },
+ {
+  "text": "язык",
+  "startMs": 32380,
+  "endMs": 32800,
+  "timestampMs": 32590,
+  "confidence": 1.0
+ },
+ {
+  "text": "переименовывают.",
+  "startMs": 32800,
+  "endMs": 33680,
+  "timestampMs": 33240,
+  "confidence": 0.98
+ },
+ {
+  "text": "Так",
+  "startMs": 33964,
+  "endMs": 34260,
+  "timestampMs": 34112,
+  "confidence": 0.98
+ },
+ {
+  "text": "появляется",
+  "startMs": 34260,
+  "endMs": 35060,
+  "timestampMs": 34660,
+  "confidence": 0.99
+ },
+ {
+  "text": "Java.",
+  "startMs": 35060,
+  "endMs": 35580,
+  "timestampMs": 35320,
+  "confidence": 0.86
+ },
+ {
+  "text": "23",
+  "startMs": 36020,
+  "endMs": 36500,
+  "timestampMs": 36260,
+  "confidence": 0.97
+ },
+ {
+  "text": "мая",
+  "startMs": 36500,
+  "endMs": 37140,
+  "timestampMs": 36820,
+  "confidence": 0.96
+ },
+ {
+  "text": "1995",
+  "startMs": 37140,
+  "endMs": 38460,
+  "timestampMs": 37800,
+  "confidence": 0.99
+ },
+ {
+  "text": "года",
+  "startMs": 38460,
+  "endMs": 39220,
+  "timestampMs": 38840,
+  "confidence": 0.92
+ },
+ {
+  "text": "его",
+  "startMs": 39220,
+  "endMs": 39520,
+  "timestampMs": 39370,
+  "confidence": 0.92
+ },
+ {
+  "text": "показывают",
+  "startMs": 39520,
+  "endMs": 40180,
+  "timestampMs": 39850,
+  "confidence": 0.99
+ },
+ {
+  "text": "миру.",
+  "startMs": 40180,
+  "endMs": 40540,
+  "timestampMs": 40360,
+  "confidence": 1.0
+ },
+ {
+  "text": "А",
+  "startMs": 40780,
+  "endMs": 41080,
+  "timestampMs": 40930,
+  "confidence": 0.97
+ },
+ {
+  "text": "позже",
+  "startMs": 41080,
+  "endMs": 41400,
+  "timestampMs": 41240,
+  "confidence": 0.99
+ },
+ {
+  "text": "на",
+  "startMs": 41400,
+  "endMs": 41500,
+  "timestampMs": 41450,
+  "confidence": 0.87
+ },
+ {
+  "text": "нём",
+  "startMs": 41500,
+  "endMs": 41620,
+  "timestampMs": 41560,
+  "confidence": 0.75
+ },
+ {
+  "text": "пишут",
+  "startMs": 41620,
+  "endMs": 42060,
+  "timestampMs": 41840,
+  "confidence": 1.0
+ },
+ {
+  "text": "первую",
+  "startMs": 42060,
+  "endMs": 42500,
+  "timestampMs": 42280,
+  "confidence": 0.98
+ },
+ {
+  "text": "версию",
+  "startMs": 42500,
+  "endMs": 42880,
+  "timestampMs": 42690,
+  "confidence": 1.0
+ },
+ {
+  "text": "Minecraft.",
+  "startMs": 42880,
+  "endMs": 43480,
+  "timestampMs": 43180,
+  "confidence": 0.87
+ },
+ {
+  "text": "Сейчас",
+  "startMs": 43940,
+  "endMs": 44320,
+  "timestampMs": 44130,
+  "confidence": 0.99
+ },
+ {
+  "text": "декабрь",
+  "startMs": 44320,
+  "endMs": 44880,
+  "timestampMs": 44600,
+  "confidence": 0.98
+ },
+ {
+  "text": "2026",
+  "startMs": 44880,
+  "endMs": 45980,
+  "timestampMs": 45430,
+  "confidence": 0.97
+ },
+ {
+  "text": "года",
+  "startMs": 45980,
+  "endMs": 46440,
+  "timestampMs": 46210,
+  "confidence": 0.97
+ },
+ {
+  "text": "и",
+  "startMs": 46440,
+  "endMs": 46860,
+  "timestampMs": 46650,
+  "confidence": 0.57
+ },
+ {
+  "text": "Java",
+  "startMs": 46860,
+  "endMs": 47140,
+  "timestampMs": 47000,
+  "confidence": 0.86
+ },
+ {
+  "text": "на",
+  "startMs": 47140,
+  "endMs": 47520,
+  "timestampMs": 47330,
+  "confidence": 0.99
+ },
+ {
+  "text": "третьем",
+  "startMs": 47520,
+  "endMs": 47940,
+  "timestampMs": 47730,
+  "confidence": 0.97
+ },
+ {
+  "text": "месте",
+  "startMs": 47940,
+  "endMs": 48260,
+  "timestampMs": 48100,
+  "confidence": 1.0
+ },
+ {
+  "text": "в",
+  "startMs": 48260,
+  "endMs": 48400,
+  "timestampMs": 48330,
+  "confidence": 1.0
+ },
+ {
+  "text": "рейтинге",
+  "startMs": 48400,
+  "endMs": 48840,
+  "timestampMs": 48620,
+  "confidence": 0.99
+ },
+ {
+  "text": "языков",
+  "startMs": 48840,
+  "endMs": 49180,
+  "timestampMs": 49010,
+  "confidence": 0.99
+ },
+ {
+  "text": "TIOBE.",
+  "startMs": 49180,
+  "endMs": 49840,
+  "timestampMs": 49510,
+  "confidence": 0.33
+ },
+ {
+  "text": "Отправь",
+  "startMs": 50060,
+  "endMs": 50520,
+  "timestampMs": 50290,
+  "confidence": 0.99
+ },
+ {
+  "text": "тому,",
+  "startMs": 50520,
+  "endMs": 50680,
+  "timestampMs": 50600,
+  "confidence": 0.88
+ },
+ {
+  "text": "кто",
+  "startMs": 50720,
+  "endMs": 50880,
+  "timestampMs": 50800,
+  "confidence": 1.0
+ },
+ {
+  "text": "учится",
+  "startMs": 50880,
+  "endMs": 51260,
+  "timestampMs": 51070,
+  "confidence": 0.98
+ },
+ {
+  "text": "программировать",
+  "startMs": 51260,
+  "endMs": 52020,
+  "timestampMs": 51640,
+  "confidence": 0.99
+ },
+ {
+  "text": "и",
+  "startMs": 52020,
+  "endMs": 52560,
+  "timestampMs": 52290,
+  "confidence": 0.8
+ },
+ {
+  "text": "после",
+  "startMs": 52560,
+  "endMs": 52860,
+  "timestampMs": 52710,
+  "confidence": 0.98
+ },
+ {
+  "text": "первого",
+  "startMs": 52860,
+  "endMs": 53280,
+  "timestampMs": 53070,
+  "confidence": 1.0
+ },
+ {
+  "text": "отказа",
+  "startMs": 53280,
+  "endMs": 53780,
+  "timestampMs": 53530,
+  "confidence": 1.0
+ },
+ {
+  "text": "хочет",
+  "startMs": 53780,
+  "endMs": 54040,
+  "timestampMs": 53910,
+  "confidence": 0.98
+ },
+ {
+  "text": "всё",
+  "startMs": 54040,
+  "endMs": 54220,
+  "timestampMs": 54130,
+  "confidence": 0.82
+ },
+ {
+  "text": "бросить.",
+  "startMs": 54220,
+  "endMs": 54700,
+  "timestampMs": 54460,
+  "confidence": 1.0
+ }
+]
